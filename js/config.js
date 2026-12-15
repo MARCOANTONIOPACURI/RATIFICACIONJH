@@ -17,7 +17,7 @@ const CONFIG = {
   MAX_ESTUDIANTES: 6,
 
   GRADOS: [
-    '1° Primaria', '2° Primaria', '3° Primaria', '4° Primaria', '5° Primaria, `6ª Primaria`'
+    '1° Primaria', '2° Primaria', '3° Primaria', '4° Primaria', '5° Primaria', '6° Primaria'
   ],
 
   // OPCIONAL: pegue aquí la URL de la aplicación web de Google Apps Script
