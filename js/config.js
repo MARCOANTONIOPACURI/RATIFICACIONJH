@@ -17,7 +17,6 @@ const CONFIG = {
   MAX_ESTUDIANTES: 6,
 
   GRADOS: [
-    'Inicial 3 años', 'Inicial 4 años', 'Inicial 5 años',
     '1° Primaria', '2° Primaria', '3° Primaria', '4° Primaria', '5° Primaria'
   ],
 
