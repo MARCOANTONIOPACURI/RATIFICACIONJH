@@ -1,0 +1,37 @@
+RATIFICACIÓN DE MATRÍCULA 2027 - COLEGIO JULIETTE HARMAN
+=======================================================
+
+CONTENIDO
+  index.html                      Página principal (el documento que llenan los padres)
+  css/estilos.css                 Diseño
+  js/config.js                    Datos del colegio, grados, WhatsApp (EDITAR AQUÍ)
+  js/logo.js                      Logo del colegio
+  js/pdf.js                       Arma el PDF con el documento ya llenado
+  js/app.js                       Lógica del formulario
+  js/vendor/jspdf.umd.min.js      Librería para crear el PDF (no tocar)
+  google-sheets-opcional/Code.gs  Opcional: guarda cada constancia en Google Sheets
+
+CÓMO PROBARLO EN SU COMPUTADORA
+  Haga doble clic en index.html (se abre en el navegador).
+
+CÓMO PUBLICARLO PARA COMPARTIR UN ENLACE (gratis)
+  Opción fácil:  entre a https://app.netlify.com/drop  y arrastre la carpeta "ratificacion".
+                 Le dará un enlace que puede enviar a los padres.
+  Otra opción:   GitHub Pages, o el hosting que ya use el colegio (subir toda la carpeta).
+
+QUÉ PASA CUANDO EL PADRE TERMINA
+  1. Llena el documento. El botón "Finalizar" se activa solo cuando todo está completo.
+  2. Al presionar Finalizar se arma el PDF con el documento ya llenado y aparece "¡Documento finalizado!".
+  3. EN CELULAR: se abre solo el menú de compartir con el PDF ya adjunto.
+     El padre elige WhatsApp, elige el contacto del director (986 081 275) y toca Enviar.
+  4. EN COMPUTADORA: se descarga el PDF y se abre el chat de WhatsApp del 986 081 275;
+     el padre adjunta el PDF (clip -> Documento) y toca Enviar.
+
+LÍMITE IMPORTANTE
+  Una página web NO puede enviar un archivo a un número de WhatsApp sin que la persona
+  elija el contacto y toque "Enviar". Es una regla de WhatsApp y de los celulares.
+  Para que el PDF llegue SIN ninguna acción del padre se necesita la API oficial de
+  WhatsApp Business (Meta) con un servidor; no está incluida en este proyecto.
+
+PARA CAMBIAR EL NÚMERO DE WHATSAPP, FECHA LÍMITE O GRADOS
+  Abra js/config.js con el Bloc de notas y edite los valores.

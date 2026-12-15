@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ratificación de matrícula 2027</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="barra">
+    <div class="logoW">W</div>
+    <div class="nombre" id="nombreArchivo">RATIFICACION_DE_MATRICULA.docx</div>
+    <div class="progreso"><div id="barra"></div></div>
+    <div class="pct" id="pct">0%</div>
+  </div>
+
+  <div class="hoja">
+    <!-- ============ FORMULARIO (el documento) ============ -->
+    <form id="form" novalidate autocomplete="off">
+      <div class="cabecera">
+        <img id="logo" alt="Logo" src="">
+        <div class="titulos">
+          <div class="col" id="colegio">COLEGIO JULIETTE HARMAN</div>
+          <div class="con">CONSTANCIA DE RATIFICACIÓN DE MATRÍCULA</div>
+        </div>
+      </div>
+
+      <div class="fecha" id="fecha"></div>
+
+      <p class="promotor">SEÑOR PROMOTOR Y DIRECTOR DE LA INSTITUCIÓN EDUCATIVA:</p>
+      <p class="promotor" id="director" style="margin-bottom:12px">LILIAN RAQUEL CORNEJO VALDIVIA</p>
+
+      <p>
+        Yo,
+        <span class="campo"><input class="w-nombre" type="text" name="apNombre" required placeholder="Sus nombres y apellidos" autocomplete="name"></span>,
+        identificado(a) con DNI N.°
+        <span class="campo"><input class="w-dni" type="text" name="apDni" required inputmode="numeric" maxlength="12" pattern="[0-9]{8,12}" placeholder="DNI"></span>,
+        con domicilio en
+        <span class="campo"><input class="w-dom" type="text" name="domicilio" required placeholder="Dirección donde vive" autocomplete="street-address"></span>,
+        en calidad de
+        <span class="campo"><select class="w-par" name="parentesco" required>
+          <option value="">Elija…</option><option>Padre</option><option>Madre</option><option>Apoderado(a)</option>
+        </select></span>
+        del/de la estudiante que se detalla a continuación, me presento ante usted y expongo:
+      </p>
+
+      <div id="estudiantes"></div>
+      <button type="button" class="agregar" id="btnAgregar">+ Agregar otro estudiante (hermano/a)</button>
+
+      <p>Que, mediante el presente documento, informo la <b>RATIFICACIÓN DE MATRÍCULA</b> del/del estudiante antes mencionado(a), para continuar sus estudios en institución <b>educativa JULIETTE HARMAN</b> durante el año escolar <span class="anio2">2027</span>, en el grado o grados indicados.</p>
+
+      <p>Asimismo, manifiesto mi conformidad con las disposiciones y procedimientos establecidos por la institución educativa para dicho proceso, y me comprometo a cumplir con las responsabilidades correspondientes como padre, madre o apoderado(a).</p>
+
+      <p>Por lo expuesto, solicito se sirva registrar y considerar la ratificación de matrícula correspondiente para mi menor hijo(a) ya que se está cumpliendo con el plazo dado hasta el <span id="limite">15 de diciembre</span>.</p>
+
+      <p>Remito dicha información al <b>WhatsApp # <span id="waNum">986081275</span></b> donde queda registrado fecha y hora de envío.</p>
+
+      <p>Muchas gracias por su atención.</p>
+
+      <label class="conforme">
+        <input type="checkbox" name="conforme" required>
+        <span>Confirmo que los datos escritos son correctos y manifiesto mi conformidad con lo indicado en este documento.</span>
+      </label>
+
+      <div class="acciones">
+        <div class="error" id="error"></div>
+        <button type="submit" class="btn" id="btn" disabled>Finalizar y enviar por WhatsApp</button>
+        <div class="aviso">El botón se activa cuando complete todo lo que pide el documento.</div>
+      </div>
+    </form>
+
+    <!-- ============ PANTALLA FINALIZADO ============ -->
+    <div id="final">
+      <div class="check">✓</div>
+      <h2>¡Documento finalizado!</h2>
+      <div>Su constancia de ratificación de matrícula quedó completa.</div>
+      <div class="codigo" id="codigo"></div>
+      <div class="aviso" id="fechaEnvio"></div>
+
+      <div class="resumen" id="resumen"></div>
+
+      <div class="paso" id="textoPaso"></div>
+
+      <button type="button" class="btn wa" id="btnCompartir" style="display:none">Enviar PDF por WhatsApp</button>
+
+      <div class="desc">
+        <a class="btn sec" id="btnWa" href="#" target="_blank" rel="noopener">Abrir chat del director</a>
+        <button type="button" class="btn sec" id="btnPdf">Descargar PDF</button>
+      </div>
+    </div>
+  </div>
+
+<script src="js/config.js"></script>
+<script src="js/logo.js"></script>
+<script src="js/vendor/jspdf.umd.min.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
